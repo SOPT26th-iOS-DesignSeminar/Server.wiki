@@ -27,3 +27,6 @@ BASE URL
 ### [5. 상점](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EC%83%81%EC%A0%90-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
 ### /store/signup
 ***
+
+### [6. 카테고리](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)
+### /category-1
