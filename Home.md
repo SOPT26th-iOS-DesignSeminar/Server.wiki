@@ -19,3 +19,7 @@ BASE URL
 ### [4. 광고배너](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EA%B4%91%EA%B3%A0%EB%B0%B0%EB%84%88)
 ### /ads
 ***
+
+### [5. 상점 등록하기](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EC%83%81%EC%A0%90-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)
+### /store/signup
+***
