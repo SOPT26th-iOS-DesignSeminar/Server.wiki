@@ -145,7 +145,7 @@ ex) /store/조스떡볶이
 {
     "status": 400,
     "success": false,
-    "message": "특정 store 값을 가져오는데 실패했습니다"
+    "message": "특정 상점 값을 가져오는데 실패했습니다"
 }
 ```
 
@@ -225,7 +225,7 @@ ex) /store/조스떡볶이
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다. store"
+    "message": "필요한 값이 없습니다."
 }
 ```
  ㅤ
