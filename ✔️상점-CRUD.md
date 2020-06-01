@@ -104,7 +104,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "store 값을 가져오는데 실패했습니다"
+    "message": "상점 정보 값을 가져오는데 실패했습니다"
 }
 ```
 
