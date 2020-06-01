@@ -245,3 +245,14 @@ ex) /store/조스떡볶이
     "message": "상점 삭제 성공"
 }
 ```
+
+### < Fail >
+
+
+```json
+{
+    "status": 400,
+    "success": false,
+    "message": "상점 삭제 실패."
+}
+```
