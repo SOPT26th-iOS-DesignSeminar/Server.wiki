@@ -75,7 +75,7 @@
 {
     "status": 400,
     "success": false,
-    "message": "필요한 값이 없습니다. store"
+    "message": "상점을 개설하는데 필요한 값이 없습니다"
 }
 ```
  ㅤ
