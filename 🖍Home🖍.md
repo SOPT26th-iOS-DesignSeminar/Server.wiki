@@ -29,7 +29,7 @@ BASE URL
 #### /filter : get
 ***
 
-### [4. 광고배너](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EA%B4%91%EA%B3%A0%EB%B0%B0%EB%84%88)
+### [4. 광고배너](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EA%B4%91%EA%B3%A0%EB%B0%B0%EB%84%88)
 #### /ads
 ***
 
