@@ -7,9 +7,8 @@ BASE URL
 # *수정해야하는 부분
 
 1. users location에 값 넣을 때 0으로 넣어짐
-2. filter sort_type 넣는 법
-3. 외래키 설정
-4. 코드 리팩토링
+2. 외래키 설정
+3. 코드 리팩토링
 
 ### [1. 상점](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EC%83%81%EC%A0%90-CRUD)
 #### 등록 /store/signup  : post
