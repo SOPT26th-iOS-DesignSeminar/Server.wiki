@@ -1,15 +1,18 @@
 -----------
 BASE URL
 -----------
-## 52.79.86.164:3000/
+## 13.209.128.238:3000/
 
 
 # *수정해야하는 부분
-1. 상점 - crud 넣고
-2. 카테고리-category-1 post / get 추가하고 category-2 post / get 추가
 
-### [1. 회원가입](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
-### /user/signup
+1. users location에 값 넣을 때 0으로 넣어짐
+2. filter sort_type 넣는 법
+3. 외래키 설정
+4. 코드 리팩토링
+
+### [1. 상점](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+### /store/signup
 ***
 
 ### [2. 로그인](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
