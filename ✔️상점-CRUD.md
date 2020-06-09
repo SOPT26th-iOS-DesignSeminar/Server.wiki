@@ -320,7 +320,18 @@ ex) /store/1
 {
     "status": 200,
     "success": true,
-    "message": "상점 삭제 성공"
+    "data": {
+        "deleteIdx": {
+            "fieldCount": 0,
+            "affectedRows": 1,
+            "insertId": 0,
+            "serverStatus": 2,
+            "warningCount": 0,
+            "message": "",
+            "protocol41": true,
+            "changedRows": 0
+        }
+    }
 }
 ```
 
