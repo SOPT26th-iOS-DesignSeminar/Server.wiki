@@ -195,7 +195,7 @@
     "data": {
         "data": [
             {
-                "idx": 2,
+                "idx": 1,
                 "sub_category_idx": 1,
                 "name": "조스 떡볶이2",
                 "address": "서울시 노원구 공릉동 33-3",
@@ -245,7 +245,7 @@ ex) store/1
 
 ```json
 {
-"sub_category_idx":2,
+"sub_category_idx":1,
 "name": "조스 떡볶이",
 "address": "서울시 노원구 공릉동 33-3",
 "avg_delivery_time": "30분",
@@ -268,13 +268,13 @@ ex) store/1
     "data": {
         "changedData": [
             {
-                "idx": 2,
+                "idx": 1,
                 "sub_category_idx": 1,
-                "name": "조스 떡볶이2",
+                "name": "조스 떡볶이",
                 "address": "서울시 노원구 공릉동 33-3",
                 "avg_delivery_time": 30,
-                "cheeta_delivery": 1,
-                "rating": 1,
+                "cheeta_delivery": 0,
+                "rating": 4,
                 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
                 "picture": "http://google.com/~~~",
                 "delivery_fee": 2000
