@@ -7,7 +7,7 @@ BASE URL
 ### [1. 상점](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EC%83%81%EC%A0%90-CRUD)
 #### 등록 /store/signup  : post
 #### 조회 /store/ : get
-#### 인덱스로 조회 /store/idx : get
+#### 상점명으로 조회 /store/name : get
 #### 수정 /store/idx : put
 #### 삭제 /store/idx  : delete
 
@@ -28,4 +28,5 @@ BASE URL
 
 ### [5. 카테고리](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)
 #### 대 카테고리 반환 : /category/main
-#### 중 카테고리 반환 : /category/sub
+#### 대 카테고리 idx로 소 카테고리 반환 : /category/main/1
+#### 소 카테고리 반환 : /category/sub
