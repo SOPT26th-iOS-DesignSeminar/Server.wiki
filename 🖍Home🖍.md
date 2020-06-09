@@ -23,7 +23,7 @@ BASE URL
 ***
 
 ### [4. 주소 입력](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EC%A3%BC%EC%86%8C%EC%B0%BD%EC%97%90%EC%84%9C-%EC%A3%BC%EC%86%8C-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)
-#### /users : post
+#### /users/signup : post
 ***
 
 ### [5. 카테고리](https://github.com/SOPT26th-iOS-DesignSeminar/Server/wiki/%E2%9C%94%EF%B8%8F%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)
