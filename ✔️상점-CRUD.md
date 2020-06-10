@@ -29,6 +29,7 @@
 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
 "picture": "http://google.com/~~~",
 "delivery_fee": 2000
+"distance": 200
 }
 ```
 * sub_category_name: 소분류 (찜,탕 등등)
@@ -40,7 +41,7 @@
 * introduce : 소개
 * picture : 사진
 * delivery_fee : 배달비
-
+* distance: 유저와의 거리(더미데이터)
 
 #### ㅤ
 ## Response
@@ -91,6 +92,7 @@
 ### < Success >
 ```json
 {
+    {
     "status": 200,
     "success": true,
     "message": "상점 정보 가져오기 성공",
@@ -98,47 +100,29 @@
         "result": [
             {
                 "idx": 1,
-                "name": "조스 떡볶이2",
-                "address": "서울시 노원구 공릉동 33-3",
-                "avg_delivery_time": "30분",
-                "cheeta_delivery": true,
+                "sub_category_idx": 3,
+                "name": "조떡",
+                "address": "공릉동",
+                "avg_delivery_time": 10,
+                "cheeta_delivery": 1,
                 "rating": 4,
                 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
-                "picture": "http://google.com/~~~",
-                "delivery_fee": 2000
+                "picture": "https://lh3.googleusercontent.com/proxy/s9_k8LNW2gCNK_3FoV420C_oSOl7wes4VH8zTmdtVb0IJYtlxsGGO7f17ndeZoVMxoocS1EpxSzd6iBypWNDHBs31_uNl-Sqan0ehojS_OYw1xlW",
+                "delivery_fee": 1000,
+                "distance": 42
             },
             {
                 "idx": 2,
-                "name": "찜탕집",
+                "sub_category_idx": 4,
+                "name": "아귀 내가 잡는다",
                 "address": "행당동",
                 "avg_delivery_time": 20,
-                "cheeta_delivery": true,
+                "cheeta_delivery": 0,
                 "rating": 3,
-                "introduce": "세상에서 제일 맛있는 찜탕집 입니다",
+                "introduce": "고니의 아귀집 입니다",
                 "picture": "https://recipe1.ezmember.co.kr/cache/recipe/2017/12/11/8abb7bc5ceede607442029340e1b72011.jpg",
-                "delivery_fee": 2000
-            },
-            {
-                "idx": 3,
-                "name": "돈까스",
-                "address": "신당동",
-                "avg_delivery_time": 30,
-                "cheeta_delivery": true,
-                "rating": 2,
-                "introduce": "세상에서 제일 맛있는 돈까스 입니다",
-                "picture": "https://recipe1.ezmember.co.kr/cache/recipe/2019/01/12/b9343d314206275c1b6d0d0c4fcc2ce71.jpg",
-                "delivery_fee": 3000
-            },
-            {
-                "idx": 4,
-                "name": "제육제육",
-                "address": "신사동",
-                "avg_delivery_time": 40,
-                "cheeta_delivery": true,
-                "rating": 1,
-                "introduce": "세상에서 제일 맛있는 제육제육 입니다",
-                "picture": "https://recipe1.ezmember.co.kr/cache/recipe/2018/07/12/5e6a64f7aef8a0b3929498384137c6b91.jpg",
-                "delivery_fee": 4000
+                "delivery_fee": 2000,
+                "distance": 12
             }
         ]
     }
@@ -205,6 +189,7 @@
                 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
                 "picture": "http://google.com/~~~",
                 "delivery_fee": 2000
+                "distance":200
             }
         ]
     }
@@ -254,6 +239,7 @@ ex) store/1
 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
 "picture": "http://google.com/~~~",
 "delivery_fee": 2000
+"distance":200
 }
 ```
 
@@ -278,6 +264,7 @@ ex) store/1
                 "introduce": "세상에서 제일 맛있는 조스 떡볶이 입니다",
                 "picture": "http://google.com/~~~",
                 "delivery_fee": 2000
+                "distance":200
             }
         ]
     }
